@@ -1,0 +1,11 @@
+*.pdf
+*.tex
+*.doc*
+*.bib
+*.zip
+*.jsonl
+*.xlsx
+__pycache__/
+*.pyc
+.env*
+*codex*

@@ -1,0 +1,17 @@
+venue,platform,batch_proxy,declared_locale,text_variant,reviews,critical
+V1,Airbnb,B1,en,original,364,8
+V1,Airbnb,B1,other,original,45,3
+V1,Airbnb,B2,en,original,311,17
+V1,Airbnb,B2,other,original,25,3
+V1,Airbnb,B3,en,original,87,5
+V1,Airbnb,B3,other,original,8,3
+V1,SeekSophie,B1,unknown,displayed,17,0
+V1,SeekSophie,B2,unknown,displayed,3,0
+V2,Airbnb,B4,en,original,216,3
+V2,Airbnb,B4,other,original,56,2
+V3,Airbnb,B1,en,original,191,10
+V3,Airbnb,B1,other,original,31,4
+V4,Airbnb,B1,en,original,122,0
+V4,Airbnb,B1,other,original,24,0
+V5,Airbnb,B3,en,original,13,0
+V5,Airbnb,B3,other,original,2,0

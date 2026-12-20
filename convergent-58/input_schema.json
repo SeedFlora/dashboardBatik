@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Batik analysis input row (restricted local frozen corpus)",
+  "description": "One UTF-8 JSON Lines object per row. Preserve the original row order. Fields not consumed by the analysis are permitted.",
+  "type": "object",
+  "required": [
+    "record_id", "record_role", "clean_text", "sentiment_4class",
+    "annotation_method", "label_status", "rating_used_for_annotation",
+    "review_text_complete", "main_domain_eligible", "quality_flags", "rating",
+    "source", "source_identity_kind", "source_review_id", "leakage_group", "venue_key"
+  ],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1, "description": "Unique archived row key used locally only."},
+    "record_role": {"type": "string", "description": "Eligible rows have the customer_text role."},
+    "clean_text": {"type": "string", "description": "Stored normalized review text. This field remains restricted."},
+    "sentiment_4class": {"enum": ["positif", "netral", "campuran", "negatif", null]},
+    "annotation_method": {"type": "string", "description": "Explicit text-label provenance independent of star rating."},
+    "label_status": {"type": "string", "description": "Status values starting with pending are excluded."},
+    "rating_used_for_annotation": {"type": "boolean", "description": "Must be false for every included row."},
+    "review_text_complete": {"type": "boolean"},
+    "main_domain_eligible": {"type": "boolean"},
+    "quality_flags": {"type": "array", "items": {"type": "string"}},
+    "rating": {"type": "integer", "minimum": 1, "maximum": 5},
+    "source": {"type": "string", "minLength": 1},
+    "source_identity_kind": {"type": "string", "description": "Eligible rows have values starting with native_."},
+    "source_review_id": {"type": "string", "minLength": 1, "description": "Platform review identifier used locally only, in combination with source."},
+    "leakage_group": {"type": "string", "minLength": 1, "description": "Existing audit grouping, subsequently reconciled with text and native identity."},
+    "venue_key": {"type": "string", "minLength": 1, "description": "Used locally to form holdouts. Outputs use coded venues, not these keys."},
+    "source_locale": {"type": ["string", "null"], "description": "Declared source locale. A null or missing value stays unknown."},
+    "is_excerpt": {"type": "boolean"},
+    "text_extent": {"type": "string"},
+    "synthetic": {"type": "boolean"},
+    "training_eligible": {"type": ["boolean", "null"]},
+    "relevance": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

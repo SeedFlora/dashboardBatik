@@ -1,0 +1,4 @@
+﻿stratum_key,stratum_label,corpus_N,sampled_n,rated_n,abstain_n,eff_weight,human_critical_n,human_critical_rate,est_corpus_critical
+prov_critical,Provisional critical (all),58,58,58,0,1.0000,29,0.5000,29.00
+prov_noncrit_below5,"Provisional non-critical, <5 stars (all)",48,48,46,2,1.0435,1,0.0217,1.04
+prov_noncrit_5star,"Provisional non-critical, 5 stars (SRS)",1409,94,94,0,14.9894,2,0.0213,29.98

@@ -1,0 +1,9 @@
+﻿model,label,unweighted_ap,ipw_ap,ipw_ap_lower,ipw_ap_upper,ipw_precision,ipw_recall,ipw_f1
+always_no_complaint,Constant,0.162,0.040,0.019,0.069,,0.000,0.000
+inverse_stars,Inverse stars,0.236,0.111,0.094,0.198,0.500,0.051,0.092
+word_lr,Word LR,0.403,0.131,0.099,0.267,0.208,0.083,0.119
+char_lr,Character LR,0.368,0.359,0.145,0.674,0.698,0.350,0.466
+word_char_lr,Combined LR,0.388,0.220,0.159,0.457,0.750,0.100,0.176
+stars_then_combined,"Stars, then text",0.366,0.256,0.212,0.388,,,
+char_minus_stars,Character minus stars,0.132,0.248,-0.025,0.573,,,
+comb_minus_stars,Combined minus stars,0.152,0.110,-0.001,0.348,,,
