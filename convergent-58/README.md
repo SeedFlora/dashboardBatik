@@ -6,6 +6,16 @@ tests using invented fixtures, and aggregate results. The baseline pipeline
 runs without the parent TemaJelajah app, a model service, or an Internet
 connection once its Python dependencies are installed.
 
+### Reading the results
+
+![Cumulative cases reached by rating and text rankings, with counts from a blinded audit](screening-audit.png)
+
+- **Where the rating helps.** The 72 reviews below five stars contain 24 provisional cases. In 76 reads, starting with low ratings guarantees 24 and yields 24.1 on average. The combined text ranking reaches 23. Using text to break ties reaches 25 in this exploratory comparison.
+- **Why the budget matters.** At 152 reads the combined text ranking reaches 31 cases, compared with 25.9 expected from ratings. These are illustrative reading budgets. No operator workload was measured.
+- **What the labels mean.** The critical class combines 57 mixed reviews and one negative review. A blinded reader agreed on 29 of the 58 provisional cases. Two abstentions left 198 rated reviews. Sampling weights give a prevalence estimate of 3.96% and agreement of κ = 0.471. These labels remain provisional.
+
+Rebuild the figure with Python and Matplotlib using `python -B plot_diagnostics.py`. It reads only the [budget grid](diagnostics/budget_grid.csv) and [audit counts](diagnostics/human_audit_strata.csv). See the [model estimates and intervals](diagnostics/human_audit_models.csv) for the uncertainty in the audit. Source reviews and row-level identifiers remain restricted.
+
 ### Contents
 
 - `sentiment_benchmark.py` runs the archived main benchmark. `cohort.py`
